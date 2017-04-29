@@ -1,1 +1,19 @@
-Welcome to the PB138-video-cartotheque wiki!
+Welcome to the PB138-video-cartotheque wiki! This is a project for the PB138 course at Masaryk University. The purpose of this application is to manage a home video cartothèque stored in an Open Document Spreadsheet (ODS) format.
+
+# Features
+
+- adding/removing items to/from the cartothèque 
+- searching items
+- managing film categories
+- listing categories with films
+- assinging films to categories
+
+# Team
+
+- Bc. Michal Bábel, učo [410434](https://is.muni.cz/osoba/410434), GitHub: [misostc](https://github.com/misostc)
+  - responsible for GUI
+- Bc. Roman Gluszny, učo [422473](https://is.muni.cz/osoba/422473), GitHub: [Alkanthor](https://github.com/Alkanthor)
+- Marcel Rebro, učo [433819](https://is.muni.cz/osoba/433819), GitHub: [mrebro](https://github.com/mrebro)
+  - responsible for GUI
+- Bc. Dávid Veliký, učo [409965](https://is.muni.cz/osoba/409965), GitHub: [DavidVeliky](https://github.com/DavidVeliky)
+  - responsible for XSD
