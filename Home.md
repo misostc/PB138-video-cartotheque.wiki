@@ -11,7 +11,7 @@ Welcome to the PB138-video-cartotheque wiki! This is a project for the PB138 cou
 # Team
 
 - Bc. Michal Bábel, učo [410434](https://is.muni.cz/auth/osoba/410434), GitHub: [misostc](https://github.com/misostc)
-  - responsible for GUI
+  - responsible for Front-end, also JAXP facade
 - Bc. Roman Gluszny, učo [422473](https://is.muni.cz/auth/osoba/422473), GitHub: [Alkanthor](https://github.com/Alkanthor)
 - Marcel Rebro, učo [433819](https://is.muni.cz/auth/osoba/433819), GitHub: [mrebro](https://github.com/mrebro)
   - responsible for JAXP facade
