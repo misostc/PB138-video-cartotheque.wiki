@@ -14,6 +14,6 @@ Welcome to the PB138-video-cartotheque wiki! This is a project for the PB138 cou
   - responsible for GUI
 - Bc. Roman Gluszny, učo [422473](https://is.muni.cz/auth/osoba/422473), GitHub: [Alkanthor](https://github.com/Alkanthor)
 - Marcel Rebro, učo [433819](https://is.muni.cz/auth/osoba/433819), GitHub: [mrebro](https://github.com/mrebro)
-  - responsible for GUI
+  - responsible for JAXP facade
 - Bc. Dávid Veliký, učo [409965](https://is.muni.cz/auth/osoba/409965), GitHub: [DavidVeliky](https://github.com/DavidVeliky)
   - responsible for XSD
