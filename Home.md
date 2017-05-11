@@ -1,5 +1,7 @@
 Welcome to the PB138-video-cartotheque wiki! This is a project for the PB138 course at Masaryk University. The purpose of this application is to manage a home video cartothèque stored in an Open Document Spreadsheet (ODS) format.
 
+[Our main site](https://misostc.github.io/PB138-video-cartotheque/)
+
 # Features
 
 - adding/removing items to/from the cartothèque 
